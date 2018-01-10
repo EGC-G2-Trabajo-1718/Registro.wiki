@@ -9,12 +9,10 @@
 - Randriamanantsoa, Pierrick
 
 ## Enlaces de interés:
-- https://github.com/EGC-G2-Trabajo-1718/Registro
-    sistema desplegado
-- http://opera.eii.us.es/egc/public/trabajo/ver/id/76
-    cualquier otro enlace de interés
-    cualquier otro enlace de interés
-
+- Repositorio: https://github.com/EGC-G2-Trabajo-1718/Registro
+- sistema desplegado
+- Wiki: https://1984.lsi.us.es/wiki-egc/index.php/Gesti%C3%B3n_del_registro_-_17_18_-_G2
+- Canal Ópera: http://opera.eii.us.es/egc/public/trabajo/ver/id/76
 
 Bienvenidos a la wiki del subsistema de registro de usuarios
 
