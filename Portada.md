@@ -2,17 +2,16 @@
 ## Grupo 2
 ## ID de opera: 3
 ## Miembros del grupo:
-- Apellidos, nombre
-- Apellidos, nombre: 5
+- De la Olla Márquez, Julio
+- González Villarreal, Rafael
 - Muñoz Domínguez, Bernardo
 - Parra Oyola, Javier
-- Apellidos, nombre: 5
+- Randriamanantsoa, Pierrick
 
-Enlaces de interés:
-
-    repositorio de código
+## Enlaces de interés:
+- https://github.com/EGC-G2-Trabajo-1718/Registro
     sistema desplegado
-    cualquier otro enlace de interés
+- http://opera.eii.us.es/egc/public/trabajo/ver/id/76
     cualquier otro enlace de interés
     cualquier otro enlace de interés
 
