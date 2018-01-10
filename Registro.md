@@ -1,3 +1,22 @@
+# Registro
+## Grupo 2
+## ID de opera: 3
+## Miembros del grupo:
+- Apellidos, nombre
+- Apellidos, nombre: 5
+- Muñoz Domínguez, Bernardo
+- Parra Oyola, Javier
+- Apellidos, nombre: 5
+
+Enlaces de interés:
+
+    repositorio de código
+    sistema desplegado
+    cualquier otro enlace de interés
+    cualquier otro enlace de interés
+    cualquier otro enlace de interés
+
+
 Bienvenidos a la wiki del subsistema de registro de usuarios
 
 ## Qué haremos
