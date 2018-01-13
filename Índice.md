@@ -1,12 +1,12 @@
 1. Resumen
 1. Introducción y contexto
-Descripción del sistema
-Planificación del proyecto
-Entorno de desarrollo
-Gestión del cambio, incidencias y depuración
-Gestión del código fuente
-Gestión de la construcción e integración continua
-Gestión de liberaciones, despliegue y entregas
-Mapa de herramientas
-Ejercicio de propuesta de cambio
-Conclusiones y trabajo futuro
+1. Descripción del sistema
+1. Planificación del proyecto
+1. Entorno de desarrollo
+1. Gestión del cambio, incidencias y depuración
+1. Gestión del código fuente
+1. Gestión de la construcción e integración continua
+1. Gestión de liberaciones, despliegue y entregas
+1. Mapa de herramientas
+1. Ejercicio de propuesta de cambio
+1. Conclusiones y trabajo futuro
