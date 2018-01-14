@@ -1,0 +1,4 @@
+El reparto de tareas y planificación del proyecto ha sido llevado a cabo por el coordinador del grupo. Además, en el caso de que llegara una incidencia externa de otro subsistema, el gestor de tareas la valoraría y asignaría a un miembro, pero consultándolo antes con el coordinador.
+Las tareas/issues han sido repartidas lo más equitatívamente posible, y siendo asignadas a los miembros que mejor podrían resolver dicha tarea.
+Las tareas que se han ido creando han sido sobre todo de código, pero también ha habido tareas de documentación y de búsqueda e investigación.
+Para más detalles, mirar el diario de grupo.
