@@ -5,7 +5,7 @@
 1. [Entorno de desarrollo](https://github.com/EGC-G2-Trabajo-1718/Registro/wiki/Entorno-de-desarrollo)
 1. [Gestión del cambio, incidencias y depuración](https://github.com/EGC-G2-Trabajo-1718/Registro/wiki/Gesti%C3%B3n-del-cambio,-incidencias-y-depuraci%C3%B3n)
 1. [Gestión del código fuente](https://github.com/EGC-G2-Trabajo-1718/Registro/wiki/Gesti%C3%B3n-del-c%C3%B3digo-fuente)
-1. Gestión de la construcción e integración continua
+1. [Gestión de la construcción e integración continua](https://github.com/EGC-G2-Trabajo-1718/Registro/wiki/Gesti%C3%B3n-de-la-construcci%C3%B3n-e-integraci%C3%B3n-continua)
 1. Gestión de liberaciones, despliegue y entregas
 1. [Mapa de herramientas](https://github.com/EGC-G2-Trabajo-1718/Registro/wiki/Mapa-de-herramientas)
 1. [Ejercicio de propuesta de cambio](https://github.com/EGC-G2-Trabajo-1718/Registro/wiki/Ejercicio-de-propuesta-de-cambio)
