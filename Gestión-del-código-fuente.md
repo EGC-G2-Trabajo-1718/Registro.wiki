@@ -1,6 +1,7 @@
 ## Cómo y cuándo hacer commit
 Para hacer un commit, se seguirá el formato propuesto por el equipo de integración. Dicho formato esta explicado [aquí](https://1984.lsi.us.es/wiki-egc/index.php/Equipo_de_integraci%C3%B3n_general_-_17_18_-_G2#Formato_general_de_commits).
-Un commit se realizará cuando una incidencia se cierre, es decir, cuando se ha desarrollado código o documentación
+
+Por otro lado, un commit se realizará cuando una incidencia se cierre, es decir, cuando se ha desarrollado código o documentación
 que satisfaga a dicha incidencia.
 
 En el repositorio existen distinas ramas:
@@ -9,7 +10,5 @@ En el repositorio existen distinas ramas:
 - Cinco ramas más, una por cada miembro del grupo. Cuando un miembro termina una issue, hace commit en su rama.
 
 Cuando una funcionalidad o tarea ha sido resuelta, y una
-rama de un miembro es estable, el Gestor de código (el coordinador
-del equipo) hará merge de la rama Development con la rama
-estable, y si es necesario, solicitará a los otros miembros que hagan
-merge de sus ramas con la rama Development.
+rama de un miembro es estable (esto es, cuando se haya hecho commit), el Gestor de código (el coordinador
+del equipo) hará merge de la rama Development con la rama estable, y si es necesario, solicitará a los otros miembros que hagan merge de sus ramas con la rama Development.
