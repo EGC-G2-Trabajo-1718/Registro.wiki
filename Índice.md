@@ -8,5 +8,5 @@
 1. Gestión de la construcción e integración continua
 1. Gestión de liberaciones, despliegue y entregas
 1. Mapa de herramientas
-1. Ejercicio de propuesta de cambio
+1. [Ejercicio de propuesta de cambio](https://github.com/EGC-G2-Trabajo-1718/Registro/wiki/Ejercicio-de-propuesta-de-cambio)
 1. Conclusiones y trabajo futuro
