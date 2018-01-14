@@ -13,8 +13,6 @@
 - Wiki: https://1984.lsi.us.es/wiki-egc/index.php/Gesti%C3%B3n_del_registro_-_17_18_-_G2
 - Canal Ópera: http://opera.eii.us.es/egc/public/trabajo/ver/id/76
 
-Bienvenidos a la wiki del subsistema de registro de usuarios
-
 ## Qué haremos
 Nos encargaremos del registro de usuarios al evento y la creación de cuentas de usuario
 
