@@ -10,3 +10,6 @@ Una vez creada la incidencia, llega un mensaje al grupo de Telegram, y el Gestor
 El Gestor de incidencias también es responsable de tener un seguimiento sobre las tareas y, si procede, modificar el formato de las mismas, entendiendo como formato las etiquetas, el estado, etc.
 
 Por otro lado, cualquier miembro del equipo puede y debe cerrar una incidencia cuando esté resuelta. La forma de cerrar una incidencia es escribir "Closes #num", (donde num es el número de la incidencia) en el commit que resuelve esa incidencia. Otra forma es cerrarla en Github, en la misma issue pulsando el botón Close.
+
+Un ejemplo puede verse en el siguiente [enlace](https://github.com/EGC-G2-Trabajo-1718/Registro/issues/19)
+Esta issue fue creada al encontrar unos pequeños errores y fue cerrada con un commit de corección de dichos errores.
