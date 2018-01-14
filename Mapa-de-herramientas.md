@@ -1,1 +1,1 @@
-![Mapa de herramientas](https://drive.google.com/open?id=1nzwDay5VV084wnQwVCxztv5lmAG0umXk)
+![Mapa de herramientas](https://lh5.googleusercontent.com/hn9ZOzPc1T_pyWfGMZ99LAnrYANkX2BS7HqUC7I7tPCt6dQ-sKt4DxDHLFOhiBBS5Gb49Sm4QV1e02urYVzD=w1366-h613)
