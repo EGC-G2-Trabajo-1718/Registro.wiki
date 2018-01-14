@@ -1,1 +1,1 @@
-Welcome to the Registro wiki!
+[Portada](https://github.com/EGC-G2-Trabajo-1718/Registro/wiki/Portada)
