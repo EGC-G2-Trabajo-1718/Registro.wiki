@@ -1,5 +1,5 @@
 1. [Resumen](https://github.com/EGC-G2-Trabajo-1718/Registro/wiki/Resumen)
-1. [Introducción y contexto](https://github.com/EGC-G2-Trabajo-1718/Registro/wiki/Introducción)
+1. [Introducción y contexto](https://github.com/EGC-G2-Trabajo-1718/Registro/wiki/Introducci%C3%B3n-y-contexto)
 1. [Descripción del sistema](https://github.com/EGC-G2-Trabajo-1718/Registro/wiki/Descripci%C3%B3n-del-sistema)
 1. [Planificación del proyecto](https://github.com/EGC-G2-Trabajo-1718/Registro/wiki/Planificación-del-proyecto)
 1. [Entorno de desarrollo](https://github.com/EGC-G2-Trabajo-1718/Registro/wiki/Entorno-de-desarrollo)
