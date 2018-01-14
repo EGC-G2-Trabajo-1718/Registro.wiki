@@ -13,3 +13,6 @@ En el repositorio existen distinas ramas:
 Cuando una funcionalidad o tarea ha sido resuelta, y una
 rama de un miembro es estable (esto es, cuando se haya hecho commit), el Gestor de código (el coordinador
 del equipo) hará merge de la rama Development con la rama estable, y si es necesario, solicitará a los otros miembros que hagan merge de sus ramas con la rama Development.
+
+## Integración con Telegram
+Se creó un grupo de Telegram en el que fue añadido el Bot de Github. Dicho bot notifica cuando se ha hecho un push a una rama, por lo que cada vez que alguien hace push a su rama, o a cualquier otra rama, el gestor de código es notificado y puede hacer los merge antes mencionados.
