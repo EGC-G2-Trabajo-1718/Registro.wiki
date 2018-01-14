@@ -13,3 +13,6 @@ Por otro lado, cualquier miembro del equipo puede y debe cerrar una incidencia c
 
 Un ejemplo puede verse en el siguiente [enlace](https://github.com/EGC-G2-Trabajo-1718/Registro/issues/19)
 Esta issue fue creada al encontrar unos pequeños errores y fue cerrada con un commit de corección de dichos errores.
+
+Por otro lado, en nuestro caso, no hemos recibido ninguna incidencia exterior. Aún así, el procedimiento sería el mismo. Llegaría un mensaje al grupo de Telegram, el gestor de incidencias valoraría la incidencia y la asignaría, y se resolvería y cerraría con un commit.
+Además, no hemos realizado incidencias a otros subsistemas.
