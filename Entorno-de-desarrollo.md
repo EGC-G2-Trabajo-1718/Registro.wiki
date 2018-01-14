@@ -1,0 +1,2 @@
+Para el desarrollo del proyecto se ha utilizado Aptana como entorno de desarrollo, y XAMPP como servidor en local.
+También se ha usado git mediante consola (git bash) y por otro lado, una máquina virtual creada por el equipo de integración, la cual contiene Wordpress.
