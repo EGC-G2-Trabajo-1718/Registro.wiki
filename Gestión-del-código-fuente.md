@@ -4,6 +4,7 @@ Para hacer un commit, se seguirá el formato propuesto por el equipo de integrac
 Por otro lado, un commit se realizará cuando una incidencia se cierre, es decir, cuando se ha desarrollado código o documentación
 que satisfaga a dicha incidencia.
 
+## Gestión de ramas
 En el repositorio existen distinas ramas:
 - La rama Master. Es la rama más estable y en la que solo puede y habrá código funcional. Cuando todo el trabajo esté desarrollado, Master lo contendrá.
 - La rama Development, en la que se irá añadiendo el código funcional de las distintas ramas.
