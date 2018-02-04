@@ -1,1 +1,0 @@
-Por lo mencionado en el apartado [Resumen](https://github.com/EGC-G2-Trabajo-1718/Registro/wiki/Resumen), y debido a la infraestructura ya montada y gestionada ahora por el Subsistema de Integración, hemos tenido que realizar el Registro usando Wordpress, por lo que hemos trabajado sobre todo con PHP.
