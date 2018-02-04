@@ -14,7 +14,7 @@
 - Canal Ópera: http://opera.eii.us.es/egc/public/trabajo/ver/id/76
 
 ## Qué haremos
-Nos encargaremos del registro de usuarios al evento y la creación de cuentas de usuario,
+Nos encargaremos del registro de usuarios al evento y la creación de cuentas de usuario.
 
 ## Qué usaremos
 Usaremos HTML, CSS, PHP y Javascript.
