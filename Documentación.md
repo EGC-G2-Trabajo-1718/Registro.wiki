@@ -83,9 +83,7 @@ Como se ha mencionado en otras secciones, las herramientas usadas son las siguie
 - Docker
 - Wordpress
 
-En la siguiente imagen se puede ver la interacción entre todas las herramientas:
-
-[Mapa de herramientas](https://drive.google.com/file/d/1nzwDay5VV084wnQwVCxztv5lmAG0umXk/view)
+En la siguiente [imagen](https://drive.google.com/file/d/1nzwDay5VV084wnQwVCxztv5lmAG0umXk/view) se puede ver la interacción entre todas las herramientas.
 
 - Github y Telegram están conectados mediante el bot de github, que notifica issues y commits.
 - Aptana está conectado con el repositorio de Github. Con XAMPP probamos el código en local.
