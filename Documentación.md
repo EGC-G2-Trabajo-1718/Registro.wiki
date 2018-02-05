@@ -104,8 +104,6 @@ Hay varias cosas que se pueden implementar en un futuro. Las detallamos a contin
 - La creación de cuentas de usuario para que una persona pueda cancelar su asistencia y se le reembolse el importe que pagó.
 - Añadir más campos al formulario para, entre otras cosas, satisfacer lo anterior mencionado. Estos campos serían la contraseña por ejemplo
 - Intentar implementar paypal o mejorar la simulación de pago con tarjeta
-- Añadir código para que un usuario al registrarse reciba un email indicándoselo
+- Añadir funcionalidad para que un usuario al registrarse reciba un email indicándoselo
 - Implementar un creador de Códigos promocionales
 - Si se decide crear cuentas de usuario, encriptar las contraseñas de dichas cuentas
-
-Como nota, decir que si tenemos o queremos presentarnos al Milestone 5, intentaremos implementar algunas de estas mejoras.
