@@ -97,7 +97,7 @@ Una propuesta de cambio sería la siguiente: Se desea añadir un nuevo campo al 
 
 # Conclusiones y trabajo futuro
 ## Conclusiones
-Lo que más nos ha llevado tiempo y esfuerzo es la creación del plugin de Wordpress, ya que ninguno de los miembros habíamos trabajado antes con Wordpress. Debido a esto, tuvimos que reducir el número de ideas y funcionalidades que teníamos pensadas para implementar, ya que el objetivo nuestro pasó a ser que funcione el código en Wordpress.
+Lo que más nos ha llevado tiempo y esfuerzo es la creación del plugin de Wordpress, ya que ninguno de los miembros habíamos trabajado antes con Wordpress. Debido a esto, tuvimos que reducir el número de ideas y funcionalidades que teníamos pensadas para implementar, ya que el objetivo nuestro pasó a ser que funcione el código en Wordpress. Aún así, el equipo de Integración tendría que modificar cosas en Wordpress para que funcione la base de datos con nuestro código (todo el código está implementado, solo faltaría conectarlo con la base de datos de Wordpress)
 Por lo demás, nos hemos sentido cómodos desarrollando todo con HTML, PHP, Javascript y CSS y nos ha ayudado a recordar el uso de dichos lenguajes.
 
 ## Trabajo futuro
