@@ -49,6 +49,9 @@ Esta issue fue creada al encontrar unos pequeños errores y fue cerrada con un c
 Por otro lado, en nuestro caso, no hemos recibido ninguna incidencia exterior. Aún así, el procedimiento sería el mismo. Llegaría un mensaje al grupo de Telegram, el gestor de incidencias valoraría la incidencia y la asignaría, y se resolvería y cerraría con un commit.
 Además, no hemos realizado incidencias a otros subsistemas.
 
+## Depuración
+Mediante el framework PHPUnit, y travis, cada vez que se realiza un commit en una rama, travis genera un build y corre las pruebas definidas en una carpeta llamada "test".
+
 # Gestión del código fuente
 ## Cómo y cuándo hacer commit
 Para hacer un commit, se seguirá el formato propuesto por el equipo de integración. Dicho formato esta explicado [aquí](https://1984.lsi.us.es/wiki-egc/index.php/Equipo_de_integraci%C3%B3n_general_-_17_18_-_G2#Formato_general_de_commits).
